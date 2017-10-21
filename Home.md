@@ -1,1 +1,8 @@
-Welcome to the libsksat wiki!
+# これなに？
+sksatのC++用ヘッダオンリライブラリ，[libsksat](https://github.com/sk2sat/libsksat)のwikiです
+
+じゃあ別にwiki要らなくねってかんじですが，はい，そうです．ようするに自分向けのメモです．
+
+あとはまあ，後輩にプログラミングを教える時に使って貰おうかななどと考えている [^1]
+
+[^1]:特に描画周りとか．blikeみたいな用途．

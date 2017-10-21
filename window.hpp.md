@@ -5,6 +5,10 @@
 そのため，<code>sksat::window</code>クラスは<code>platform.hpp</code>で検出されたプラットフォーム向けの派生クラスを<code>using</code>したものとなっている．
 </details>
 
+***
+
+[サンプルコード](https://github.com/sk2sat/libsksat/blob/master/example/window.cc)
+
 ### sksat::windowのメンバ
 #### staticメンバ
 
